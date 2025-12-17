@@ -1,0 +1,86 @@
+[
+  {
+    "restaurant": "Chez Maman",
+    "address": "1401 18th St, San Francisco, CA 94107",
+    "review": "Expensive but worth the price. P1 duck confit, P2 pan seared salmon with lemon mustard sauce.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Ushi Taro Ramen SOMA",
+    "address": "343 8th St, San Francisco, CA 94103",
+    "review": "Excellent ramen, truffle in broth is kinda cheating lol, too good. Traditional Paitan + bone marrow.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Mensho Tokyo SF",
+    "address": "672 Geary St, San Francisco, CA 94102",
+    "review": "Sacrilegious ramen place, if you are up for something new, rec go try Signature Tori Paitan Ramen (this is the most normal one).",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Taishoken San Francisco",
+    "address": "665 Valencia St, San Francisco, CA 94110",
+    "review": "Smooth & soothing food place. Shio Chuka Soba (yysy有点像葱油面?).",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Ramenwell",
+    "address": "3378 18th St, San Francisco, CA 94110",
+    "review": "Signature Pork Ramen.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Mission Rock Resort",
+    "address": "817 Terry A Francois Blvd, San Francisco, CA 94158",
+    "review": "High end seafood restaurant. Blackened salmon & mission rock cioppino.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Sotto Mare",
+    "address": "552 Green St, San Francisco, CA 94133",
+    "review": "One of the best Italian seafood restaurants in SF, always a line. The 'Best Damn Crab Cioppino' (for 2 people) & Octopus salad.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Marufuku Ramen",
+    "address": "1581 Webster St #235, San Francisco, CA 94115",
+    "review": "Authentic and classic tonkotsu ramen in town. Hakata tonkotsu dx.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Taqueria El Farolito",
+    "address": "2779 Mission St, San Francisco, CA 94110",
+    "review": "Closes at 2:45 AM and has massive burritos.",
+    "reviewer": "Kevin Liu"
+  },
+  {
+    "restaurant": "House of Prime Rib",
+    "address": "1906 Van Ness Ave, San Francisco, CA 94109",
+    "review": "Best steak I ever had! Reservation line goes half a year, the strat is to go to the restaurant at 5pm and wait for a seat real time. Warning that the wait could be 2 hours long, please plan accordingly. House of prime rib cut, come with sour dough & salad.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Daeho Kalbijjim & Beef Soup",
+    "address": "1620 Post St, San Francisco, CA 94115",
+    "review": "One of the few places that have good Korean food. Ordered a braised short ribs pot, for 3-4 people (added rice).",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "State Bird Provisions",
+    "address": "1529 Fillmore St, San Francisco, CA 94115",
+    "review": "A special Asian fusion restaurant where waiters bring trays of small dishes out where you can pick up at your table. Fried quail (their signature), red trout, duck liver (small dishes), crispy pork belly.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Sushi Chef / Eat Sushi",
+    "address": "1516 Folsom St, San Francisco, CA 94103",
+    "review": "Part of a chain run by the same owner, and have same menu. Really good restaurant with bad location. Sunflower, Toro Special (best), A5 Wagyu. Also ordered their lion king roll for DoorDash lunch, would order again.",
+    "reviewer": "Nicky He"
+  },
+  {
+    "restaurant": "Nojo Ramen Tavern",
+    "address": "231 Franklin St, San Francisco, CA 94102",
+    "review": "Went twice, only their signature is worth it, but signature has the possibility of running out in late hours... Signature chicken leg shoyu ramen, Tokyo, Spicy Tantan Miso, Fried Chicken.",
+    "reviewer": "Nicky He"
+  }
+]
